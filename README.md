@@ -14,7 +14,7 @@ Then open the URL Vite prints (default `http://localhost:5173`).
 
 ## Links
 
-- **Deployment:** _coming soon_
+- **Deployment:** https://highlevel-five.vercel.app/
 - **Project docs:** https://docs.google.com/document/d/105gffei5K3kFifTjQf2SYRI6-riq_YYzT9VHCIpVVw8/edit?usp=sharing
 - **Project video:** _coming soon_
 
