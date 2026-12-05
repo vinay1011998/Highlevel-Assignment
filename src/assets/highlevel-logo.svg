@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 190" role="img" aria-label="HighLevel">
+  <title>HighLevel</title>
+
+  <!-- yellow arrow: medium height -->
+  <path d="M 35 15 L 55 45 L 46 45 L 46 175 L 24 175 L 24 45 L 15 45 Z" fill="#FDB913" />
+
+  <!-- blue arrow: shortest -->
+  <path d="M 80 75 L 100 105 L 91 105 L 91 175 L 69 175 L 69 105 L 60 105 Z" fill="#2F9BFF" />
+
+  <!-- green arrow: tallest -->
+  <path d="M 125 0 L 145 30 L 136 30 L 136 175 L 114 175 L 114 30 L 105 30 Z" fill="#3CC95A" />
+
+  <text
+    x="172"
+    y="152"
+    font-family="Roboto, Helvetica, Arial, sans-serif"
+    font-size="100"
+    font-weight="700"
+    fill="#1a1a1a"
+  >HighLevel</text>
+</svg>

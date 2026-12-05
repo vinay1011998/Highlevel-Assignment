@@ -1,0 +1,179 @@
+.header {
+  display: grid;
+  gap: 0;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface-2);
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--muted);
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.header > div {
+  padding: 10px 12px;
+  display: flex;
+  align-items: center;
+}
+
+.header > div:not(:last-child) {
+  border-right: 1px solid var(--border);
+}
+
+/* Header cells are flex containers (above), so text-align from the shared
+   .alignCenter/.alignRight classes (used on .cell too) has no effect here —
+   flexbox positions children via justify-content instead. */
+.header .alignCenter {
+  justify-content: center;
+}
+
+.header .alignRight {
+  justify-content: flex-end;
+}
+
+.scroll {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: auto;
+  position: relative;
+  scrollbar-width: thin;
+}
+
+.scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.scroll::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 3px;
+}
+
+.scrollSpacer {
+  position: relative;
+  width: 100%;
+}
+
+.row {
+  position: absolute;
+  left: 0;
+  right: 0;
+  display: grid;
+  align-items: center;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.focused {
+  outline: 2px solid var(--focus);
+  outline-offset: -2px;
+}
+
+.row:hover {
+  background: rgba(0, 0, 0, 0.04);
+}
+
+.selected {
+  background: rgba(47, 111, 179, 0.06);
+}
+
+.selected:hover {
+  background: rgba(47, 111, 179, 0.09);
+}
+
+.changed {
+  box-shadow: inset 3px 0 0 0 var(--changed-bar);
+}
+
+.cell {
+  padding: 0 12px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 13px;
+  color: var(--ink);
+  text-align: left;
+}
+
+.alignCenter {
+  text-align: center;
+}
+
+.alignRight {
+  text-align: right;
+}
+
+.amount {
+  font-variant-numeric: tabular-nums;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.message {
+  padding: 24px;
+  text-align: center;
+  color: var(--muted);
+}
+
+.banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 16px;
+  background: var(--select);
+  border-bottom: 1px solid var(--border);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.bannerMuted {
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.pendingStage,
+.failedStage {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.footer {
+  position: sticky;
+  bottom: 0;
+  z-index: 1;
+  height: 44px;
+  background: var(--surface-2);
+  border-top: 1px solid var(--border);
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.footerGrid {
+  display: grid;
+  align-items: center;
+  height: 100%;
+  /* Must be the exact same width as .header/.row (no container padding here)
+     so the shared COLUMN_TEMPLATE tracks land at the same pixel offsets. */
+}
+
+/* Floats over the footer's trailing (always-empty) Owner/Last activity/
+   Actions cells instead of consuming flex space, which would otherwise
+   narrow footerGrid relative to the header/rows and misalign columns. */
+.backToTop {
+  position: absolute;
+  top: 50%;
+  right: 16px;
+  transform: translateY(-50%);
+}
+
+.footerTotal {
+  font-weight: 700;
+  color: var(--ink);
+}

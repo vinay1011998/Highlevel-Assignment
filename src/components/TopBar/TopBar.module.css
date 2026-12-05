@@ -1,0 +1,11 @@
+.topBar {
+  padding: 12px 24px;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+
+.logo {
+  height: 28px;
+  width: auto;
+  cursor: pointer;
+}

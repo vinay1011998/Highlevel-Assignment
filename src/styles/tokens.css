@@ -1,0 +1,67 @@
+:root {
+  /* brand */
+  --navy: #17385b; /* buttons, P0 badge, logo, avatars, "renewal" + change signals */
+  --royal: #2f6fb3; /* interactive blue: active filter, "new" tag, selection, focus */
+  --surface: #ffffff; /* table + cards */
+
+  /* ground + neutrals */
+  --bg: #f4f7fb;
+  --surface-2: #f8fafd;
+  --surface-3: #eef3f8;
+  --ink: #1c2a3a;
+  --muted: #5d6b7e;
+  --faint: #8d9db0;
+  --border: #d6e0ea;
+
+  /* roles */
+  --primary: var(--royal);
+  --primary-ink: #235a95;
+  --accent: var(--navy);
+  --focus: var(--royal);
+  --select: #e8f1fb; /* selected row = light blue, white otherwise */
+  --danger: #c43d32;
+  --danger-bg: #fdeceb;
+  --ok: #1f8a5b;
+  --ok-bg: #e7f5ee;
+
+  /* priority ramp: navy P0 -> quiet neutral, all within the blue family */
+  --p0-bg: #17385b;
+  --p0-fg: #fff;
+  --p1-bg: #d4e6f7;
+  --p1-fg: #235a95;
+  --p2-bg: #e5eef6;
+  --p2-fg: #44607d;
+  --p3-bg: #eef3f8;
+  --p3-fg: #6f8097;
+
+  /* teammate change = navy left-rule on a white row (no fill) */
+  --changed-bar: #17385b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family:
+    Roboto,
+    Helvetica,
+    Arial,
+    sans-serif;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden;
+}
